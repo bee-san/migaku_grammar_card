@@ -1,4 +1,7 @@
 # migaku_grammar_card
+
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+
 Migaku card format but made for grammar.
 
 For use with https://migaku.com/
